@@ -11,13 +11,13 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "axios": "0.27.2",
-    "express": "^4.21.2",
+    "axios": "0.34.0",
+    "express": "^4.22.3",
     "google-auth-library": "^9.15.0",
     "google-spreadsheet": "^4.1.4"
   },
   "overrides": {
-    "axios": "0.27.2"
+    "axios": "0.34.0"
   },
   "bin": "server.js",
   "pkg": {
